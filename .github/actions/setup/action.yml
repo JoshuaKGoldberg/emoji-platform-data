@@ -12,7 +12,7 @@ inputs:
     required: false
   node-version:
     description: Node.js version to use
-    default: 26.13.1
+    default: 26.15.0
     required: false
   skip-checkout:
     description: Skip the checkout step if the repo is already checked out
