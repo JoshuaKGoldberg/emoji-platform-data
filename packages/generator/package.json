@@ -45,7 +45,7 @@
     "@emoji-mart/data": "^1.2.1",
     "change-case": "^5.4.4",
     "emoji-toolkit": "^11.0.0",
-    "emojipedia": "^0.4.0",
+    "emojipedia": "^0.6.0",
     "fast-glob": "^3.3.3",
     "gemoji": "^8.1.0",
     "title-case": "^4.3.2",
